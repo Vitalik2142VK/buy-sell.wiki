@@ -1,4 +1,8 @@
 # Controllers
+<details>
+
+<summary>AnnounceController</summary>
+
 ## `AnnounceController`
 
 ### ___Description___: 
@@ -8,9 +12,66 @@ Designed to work with ads.
 [AnnounceService](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Documentation#announceserviceimpl)
 
 ### ___Methods:___
-### `getAll`
 
----
+
+<details>
+<summary>getAll</summary>
+
+___View___: `getAll()`
+
+___Description___: Returns all existing ads.
+
+___Returned statuses and Json objects___: 
+* 200 - is OK. Json:
+``` Json
+{
+  "count": 0,
+  "results": [
+    {
+      "author": 0,
+      "image": "string",
+      "pk": 0,
+      "price": 0,
+      "title": "string"
+    }
+  ]
+}
+```
+</details>
+
+
+<details>
+<summary>getAllOfUser</summary>
+
+___View___: `getAllOfUser(@AuthenticationPrincipal UserAuth userDetails)`
+
+___Description___: Returns all existing ads of the authorized user.
+
+___Returned statuses and Json objects___: 
+* 200 - is OK. Json:
+``` Json
+{
+  "count": 0,
+  "results": [
+    {
+      "author": 0,
+      "image": "string",
+      "pk": 0,
+      "price": 0,
+      "title": "string"
+    }
+  ]
+}
+```
+
+* 401 - `NotFoundUserException` if the user is not logged in.
+</details>
+
+
+
+</details>
+
+***
 
 #  Services
 ## `AnnounceServiceImpl`
