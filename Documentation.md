@@ -17,7 +17,7 @@ Designed to work with ads.
 <details>
 <summary>getAll</summary>
 
-___View___: `getAll()`
+### ___View___: `getAll()`
 
 ___Description___: Returns all existing ads.
 
@@ -43,7 +43,7 @@ ___Returned statuses and Json objects___:
 <details>
 <summary>getAllOfUser</summary>
 
-___View___: `getAllOfUser(@AuthenticationPrincipal UserAuth userDetails)`
+### ___View___: `getAllOfUser(@AuthenticationPrincipal UserAuth userDetails)`
 
 ___Description___: Returns all existing ads of the authorized user.
 
