@@ -156,3 +156,19 @@ UserChangeDto| putUser(UserChangeDto userChange, UserAuth userDetails)|change da
 void| putUserImage(MultipartFile image, UserAuth userDetails)|update the user's image
 
 </details>
+
+
+***
+
+
+#  Exception
+
+<details>
+<summary>NotFoundUserException</summary>
+
+## `NotFoundUserException`
+
+___Description___: Occurs if the user is not registered or logged in.
+
+</details>
+
