@@ -71,9 +71,15 @@ ___Returned statuses and Json objects___:
 
 </details>
 
+
 ***
 
+
 #  Services
+
+<details>
+<summary>AnnounceServiceImpl</summary>
+
 ## `AnnounceServiceImpl`
 
 ___Description___: implementation of CRUD for ads, the administrator can delete or edit all ads, and users can only their own. Implements the `AnnounceService` interface
@@ -91,10 +97,15 @@ void| delete(Integer announceId)|the method delete announce
 AnnounceDtoOut| updateInfo(Integer announceId, CreateOrUpdateAd property)|the method update announce info
 String| updateImage(Integer announceId, MultipartFile image)|the method update announce image
 boolean| checkAuthor(Principal principal, int announceId) |the method checks the user
+</details>
+
+
+<details>
+<summary>AuthServiceImpl</summary>
 
 ## `AuthServiceImpl`
 
-___Description___: .
+___Description___: New user registration and authentication. Implements the `AuthService` interface.
 
 ___Dependencies___: `UserAuthDetailsService`, `PasswordEncoder`. `UserRepository`
 
@@ -103,10 +114,15 @@ Type of return value | Name and accepted arguments | Short description
 -- | -- | --
 boolean| login(String userName, String password)|
 boolean| register(Register register)|
+</details>
+
+
+<details>
+<summary>CommentServiceImpl</summary>
 
 ## `CommentServiceImpl`
 
-___Description___: implementing CRUD for comments, the administrator can delete or edit all comments, and users can only edit their own.
+___Description___:  implementing CRUD for comments, the administrator can delete or edit all comments, and users can only edit their own. Implements the `CommentService` interface
 
 ___Dependencies___: `CommentRepository`, `AnnounceRepository`. `UserRepository`. `CommentMapper`
 
@@ -119,10 +135,15 @@ void| deleteAdComment(Integer adId, Integer commentId)| deletes the comment to t
 CommentDto| updateComment(Integer adId, Integer commentId, CreateOrUpdateCommentDto createOrUpdateCommentDto)|update the comment to the ad by the ad id and comment id
 boolean| checkAuthor(Principal principal, int commentId, int adId)|checks the author of the ad
 boolean| checkUserAuthorization(Principal principal)|checking user authorization
+</details>
+
+
+<details>
+<summary>UserServiceImpl</summary>
 
 ## `UserServiceImpl`
 
-___Description___: CRUD implementation for users.
+___Description___: CRUD implementation for users. Implements the `UserService` interface
 
 ___Dependencies___: `UserRepository`, `UserMapper`. `PasswordEncoder`. `WorkImagePathAndUrl`
 
@@ -134,4 +155,4 @@ UserDto| getUserDto(UserAuth userDetails)|provides data about the current user
 UserChangeDto| putUser(UserChangeDto userChange, UserAuth userDetails)|change data about the current user
 void| putUserImage(MultipartFile image, UserAuth userDetails)|update the user's image
 
-
+</details>
