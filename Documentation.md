@@ -64,7 +64,7 @@ ___Returned statuses and Json objects___:
 }
 ```
 
-* 401 - `NotFoundUserException` if the user is not logged in.
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Documentation#notfounduserexception) if the user is not logged in.
 </details>
 
 
