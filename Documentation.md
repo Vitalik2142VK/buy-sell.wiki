@@ -1,4 +1,7 @@
-#  Controllers
+<details> 
+#   <summary>Controllers</summary>
+
+# Controllers
 ## `AnnounceController`
 
 ### ___Description___: 
@@ -9,7 +12,7 @@ Designed to work with ads.
 
 ### ___Methods:___
 ### `getAll`
-
+</details>
 
 ---
 
