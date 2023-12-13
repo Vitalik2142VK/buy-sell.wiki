@@ -1,14 +1,22 @@
 #  Controllers
 ## `AnnounceController`
-___Description___: Designed to work with ads.
 
-___Dependencies___: [AnnounceService](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Documentation#announceserviceimpl)
+### ___Description___: 
+Designed to work with ads.
+
+### ___Dependencies___: 
+[AnnounceService](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Documentation#announceserviceimpl)
+
+### ___Methods:___
+### `getAll`
+
+
 ---
 
 #  Services
 ## `AnnounceServiceImpl`
 
-___Description___: implementation of CRUD for ads, the administrator can delete or edit all ads, and users can only their own.
+___Description___: implementation of CRUD for ads, the administrator can delete or edit all ads, and users can only their own. Implements the `AnnounceService` interface
 
 ___Dependencies___: `AnnounceRepository`, `UserRepository`. `CommentRepository`. `AnnounceMapper`. `WorkImagePathAndUrl`
 
