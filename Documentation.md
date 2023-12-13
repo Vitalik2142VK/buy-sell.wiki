@@ -1,3 +1,10 @@
+#  Controllers
+## `AnnounceController`
+___Description___: Designed to work with ads.
+
+___Dependencies___: [AnnounceService](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Documentation#announceserviceimpl)
+---
+
 #  Services
 ## `AnnounceServiceImpl`
 
