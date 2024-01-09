@@ -120,11 +120,12 @@ ___Returned statuses and Json objects___:
 
 
 <details>
-<summary>get</summary>
+<summary>delete</summary>
 
-___View___: `get(@PathVariable Integer id)`
+___View___: `delete(@PathVariable Integer id,
+                    @AuthenticationPrincipal UserAuth userDetails)`
 
-___Description___: Provides information about the ad by the specified ID.
+___Description___: Deletes the ad by the specified ID.
 
 ___Returned statuses and Json objects___: 
 * 204 - No Content.
@@ -132,7 +133,6 @@ ___Returned statuses and Json objects___:
 * 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
 
 * 403 - [UserNotAuthorAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#usernotauthorannounceexception) the user is not the author of the ad
-</details>
 
 * 404 - [NotFoundAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundannounceexception) ad not found or not exist.
 </details>
