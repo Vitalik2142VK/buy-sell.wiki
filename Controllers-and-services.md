@@ -65,7 +65,39 @@ ___Returned statuses and Json objects___:
 </details>
 
 
+<details>
+<summary>add</summary>
+
+___View___: `add(@RequestPart CreateOrUpdateAd properties,
+                 @RequestPart MultipartFile image,
+                 @AuthenticationPrincipal UserAuth userDetails)`
+
+___Description___: Creates a new ad by an authorized user.
+
+___Returned statuses and Json objects___: 
+* 201 - Created. Json:
+``` Json
+{
+  "author": 0,
+  "image": "string",
+  "pk": 0,
+  "price": 0,
+  "title": "string"
+}
+```
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) if the user is not logged in.
+</details>
+
+
+
+
+
+
 ***
+
+
+
 
 
 #  Services
