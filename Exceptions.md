@@ -14,4 +14,4 @@ ___Description___: Occurs if an ad with the specified ID was not found.
 
 ### `NotFoundCommentException`
 
-___Description___: Occurs if an ad with the specified ID was not found.
+___Description___: Occurs if an comment with the specified ID was not found.
