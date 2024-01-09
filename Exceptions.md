@@ -11,3 +11,7 @@ ___Description___: Occurs if the user is not the author of the ad specified by I
 ### `NotFoundAnnounceException`
 
 ___Description___: Occurs if an ad with the specified ID was not found.
+
+### `NotFoundCommentException`
+
+___Description___: Occurs if an ad with the specified ID was not found.
