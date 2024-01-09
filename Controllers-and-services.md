@@ -61,7 +61,7 @@ ___Returned statuses and Json objects___:
 }
 ```
 
-* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) if the user is not logged in.
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
 </details>
 
 
@@ -86,7 +86,7 @@ ___Returned statuses and Json objects___:
 }
 ```
 
-* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) if the user is not logged in.
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
 </details>
 
 
@@ -113,11 +113,29 @@ ___Returned statuses and Json objects___:
 }
 ```
 
-* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) if the user is not logged in.
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
 
 * 404 - [NotFoundAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundannounceexception) ad not found or not exist.
 </details>
 
+
+<details>
+<summary>get</summary>
+
+___View___: `get(@PathVariable Integer id)`
+
+___Description___: Provides information about the ad by the specified ID.
+
+___Returned statuses and Json objects___: 
+* 204 - No Content.
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
+
+* 403 - [UserNotAuthorAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#usernotauthorannounceexception) the user is not the author of the ad
+</details>
+
+* 404 - [NotFoundAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundannounceexception) ad not found or not exist.
+</details>
 
 
 
