@@ -208,7 +208,7 @@ ___Returned statuses and Json objects___:
 Designed to work with authorization and authentication.
 
 ### ___Dependencies___: 
-[AnnounceService](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Documentation#announceserviceimpl)
+[AuthServiceImpl](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Controllers-and-services#authserviceimpl)
 
 ### ___Methods:___
 
@@ -224,9 +224,6 @@ Designed to work with authorization and authentication.
 
 
 #  Services
-
-<details>
-<summary>AnnounceServiceImpl</summary>
 
 ## `AnnounceServiceImpl`
 
@@ -245,11 +242,8 @@ void| delete(Integer announceId)|the method delete announce
 AnnounceDtoOut| updateInfo(Integer announceId, CreateOrUpdateAd property)|the method update announce info
 String| updateImage(Integer announceId, MultipartFile image)|the method update announce image
 boolean| checkAuthor(Principal principal, int announceId) |the method checks the user
-</details>
 
 
-<details>
-<summary>AuthServiceImpl</summary>
 
 ## `AuthServiceImpl`
 
@@ -262,11 +256,8 @@ Type of return value | Name and accepted arguments | Short description
 -- | -- | --
 boolean| login(String userName, String password)|
 boolean| register(Register register)|
-</details>
 
 
-<details>
-<summary>CommentServiceImpl</summary>
 
 ## `CommentServiceImpl`
 
@@ -283,11 +274,8 @@ void| deleteAdComment(Integer adId, Integer commentId)| deletes the comment to t
 CommentDto| updateComment(Integer adId, Integer commentId, CreateOrUpdateCommentDto createOrUpdateCommentDto)|update the comment to the ad by the ad id and comment id
 boolean| checkAuthor(Principal principal, int commentId, int adId)|checks the author of the ad
 boolean| checkUserAuthorization(Principal principal)|checking user authorization
-</details>
 
 
-<details>
-<summary>UserServiceImpl</summary>
 
 ## `UserServiceImpl`
 
@@ -302,5 +290,3 @@ boolean| changePassword(NewPasswordUser newPassword, UserAuth userDetails)|chang
 UserDto| getUserDto(UserAuth userDetails)|provides data about the current user
 UserChangeDto| putUser(UserChangeDto userChange, UserAuth userDetails)|change data about the current user
 void| putUserImage(MultipartFile image, UserAuth userDetails)|update the user's image
-
-</details>
