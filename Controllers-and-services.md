@@ -202,6 +202,17 @@ ___Returned statuses and Json objects___:
 </details>
 
 
+## `AuthController`
+
+### ___Description___: 
+Designed to work with authorization and authentication.
+
+### ___Dependencies___: 
+[AnnounceService](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Documentation#announceserviceimpl)
+
+### ___Methods:___
+
+
 
 
 
