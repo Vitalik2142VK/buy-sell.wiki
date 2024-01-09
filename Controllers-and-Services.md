@@ -283,8 +283,81 @@ ___Returned statuses and Json objects___:
 
 * 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
 
-* 404 - [NotFoundCommentException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundcommentexception) command not found or not exist.
+* 404 - [NotFoundAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundannounceexception) ad not found or not exist.
 </details>
+
+
+<details>
+<summary>createComment</summary>
+
+___View___: `createComment(Integer id, CreateOrUpdateCommentDto createOrUpdateCommentDto, UserAuth userDetails)`
+
+___Description___: Creates new comment of the ad specified by ID.
+
+___Returned statuses and Json objects___: 
+* 200 - OK. Json:
+``` Json
+{
+  "author": 0,
+  "authorImage": "string",
+  "authorFirstName": "string",
+  "createdAt": 0,
+  "pk": 0,
+  "text": "string"
+}
+```
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
+
+* 404 - [NotFoundAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundannounceexception) ad not found or not exist.
+</details>
+
+
+<details>
+<summary>deleteAdComment</summary>
+
+___View___: `deleteAdComment(Integer adId, Integer commentId)`
+
+___Description___: Delete an existing comment specified by ID.
+
+___Returned statuses and Json objects___: 
+* 204 - No content.
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
+
+* 403 - [UserNotAuthorCommentException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#usernotauthorcommentexception) the user is not logged in.
+
+* 404 - [NotFoundAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundannounceexception) ad not found or not exist. [NotFoundCommentException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundcommentexception) comment not found or not exist.
+</details>
+
+
+<details>
+<summary>updateComment</summary>
+
+___View___: `updateComment(Integer adId, Integer commentId, CreateOrUpdateCommentDto createOrUpdateCommentDto)`
+
+___Description___: Update an existing comment specified by ID.
+
+___Returned statuses and Json objects___: 
+* 200 - OK. Json:
+``` Json
+{
+  "author": 0,
+  "authorImage": "string",
+  "authorFirstName": "string",
+  "createdAt": 0,
+  "pk": 0,
+  "text": "string"
+}
+```
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
+
+* 403 - [UserNotAuthorCommentException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#usernotauthorcommentexception) the user is not logged in.
+
+* 404 - [NotFoundAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundannounceexception) ad not found or not exist. [NotFoundCommentException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundcommentexception) comment not found or not exist.
+</details>
+
 
 
 <br>
