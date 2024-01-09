@@ -138,6 +138,72 @@ ___Returned statuses and Json objects___:
 </details>
 
 
+<details>
+<summary>updateInfo</summary>
+
+___View___: `updateInfo(@PathVariable Integer id,
+                        @RequestBody CreateOrUpdateAd property)`
+
+___Description___: Updates the ad by the specified ID.
+
+___Returned statuses and Json objects___: 
+* 200 - OK. Json:
+``` Json
+{
+  "author": 0,
+  "image": "string",
+  "pk": 0,
+  "price": 0,
+  "title": "string"
+}
+```
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
+
+* 403 - [UserNotAuthorAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#usernotauthorannounceexception) the user is not the author of the ad
+
+* 404 - [NotFoundAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundannounceexception) ad not found or not exist.
+</details>
+
+
+<details>
+<summary>updateImage</summary>
+
+___View___: `updateImage(@PathVariable Integer id,
+                         @RequestPart MultipartFile image)`
+
+___Description___: Updates the ad image by the specified ID.
+
+___Returned statuses and Json objects___: 
+* 200 - OK.
+```
+[
+  "string"
+]
+```
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
+
+* 403 - [UserNotAuthorAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#usernotauthorannounceexception) the user is not the author of the ad
+
+* 404 - [NotFoundAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundannounceexception) ad not found or not exist.
+</details>
+
+
+<details>
+<summary>getImage</summary>
+
+___View___: `getImage(@PathVariable("name_image") String nameImage)`
+
+___Description___: Returns an array of bytes by the specified image name.
+
+___Returned statuses and Json objects___: 
+* 200 - OK.
+</details>
+
+
+
+
 
 
 ***
