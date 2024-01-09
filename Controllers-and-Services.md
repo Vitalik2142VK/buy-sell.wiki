@@ -284,7 +284,7 @@ ___Returned statuses and Json objects___:
 * 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
 
 * 404 - [NotFoundCommentException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundcommentexception) command not found or not exist.
-
+<details>
 
 
 <br>
