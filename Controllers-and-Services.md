@@ -40,7 +40,7 @@ ___Returned statuses and Json objects___:
 <details>
 <summary>getAllOfUser</summary>
 
-___View___: `getAllOfUser(@AuthenticationPrincipal UserAuth userDetails)`
+___View___: `getAllOfUser(UserAuth userDetails)`
 
 ___Description___: Returns all existing ads of the authorized user.
 
@@ -68,9 +68,9 @@ ___Returned statuses and Json objects___:
 <details>
 <summary>add</summary>
 
-___View___: `add(@RequestPart CreateOrUpdateAd properties,
-                 @RequestPart MultipartFile image,
-                 @AuthenticationPrincipal UserAuth userDetails)`
+___View___: `add(CreateOrUpdateAd properties,
+                 MultipartFile image,
+                 UserAuth userDetails)`
 
 ___Description___: Creates a new ad by an authorized user.
 
@@ -93,7 +93,7 @@ ___Returned statuses and Json objects___:
 <details>
 <summary>get</summary>
 
-___View___: `get(@PathVariable Integer id)`
+___View___: `get(Integer id)`
 
 ___Description___: Provides information about the ad by the specified ID.
 
@@ -122,8 +122,8 @@ ___Returned statuses and Json objects___:
 <details>
 <summary>delete</summary>
 
-___View___: `delete(@PathVariable Integer id,
-                    @AuthenticationPrincipal UserAuth userDetails)`
+___View___: `delete(Integer id,
+                    UserAuth userDetails)`
 
 ___Description___: Deletes the ad by the specified ID.
 
@@ -141,8 +141,8 @@ ___Returned statuses and Json objects___:
 <details>
 <summary>updateInfo</summary>
 
-___View___: `updateInfo(@PathVariable Integer id,
-                        @RequestBody CreateOrUpdateAd property)`
+___View___: `updateInfo(Integer id,
+                        CreateOrUpdateAd property)`
 
 ___Description___: Updates the ad by the specified ID.
 
@@ -169,8 +169,8 @@ ___Returned statuses and Json objects___:
 <details>
 <summary>updateImage</summary>
 
-___View___: `updateImage(@PathVariable Integer id,
-                         @RequestPart MultipartFile image)`
+___View___: `updateImage(Integer id,
+                         MultipartFile image)`
 
 ___Description___: Updates the ad image by the specified ID.
 
@@ -193,7 +193,7 @@ ___Returned statuses and Json objects___:
 <details>
 <summary>getImage</summary>
 
-___View___: `getImage(@PathVariable("name_image") String nameImage)`
+___View___: `getImage(String nameImage)`
 
 ___Description___: Returns an array of bytes by the specified image name.
 
@@ -218,12 +218,12 @@ Designed to work with authorization, authentication and registration of new user
 <details>
 <summary>login</summary>
 
-___View___: `login(@RequestBody Login login)`
+___View___: `login(Login login)`
 
 ___Description___: User authentication.
 
 ___Returned statuses and Json objects___: 
-* 201 - OK.
+* 200 - OK.
 
 * 401 - Unauthorized.
 </details>
@@ -232,7 +232,7 @@ ___Returned statuses and Json objects___:
 <details>
 <summary>register</summary>
 
-___View___: `register(@RequestBody Register register)`
+___View___: `register(Register register)`
 
 ___Description___: Registering a new user.
 
@@ -241,6 +241,49 @@ ___Returned statuses and Json objects___:
 
 * 400 - Bad Request.
 </details>
+
+
+
+
+## `CommentController`
+
+### ___Description___: 
+Designed to work with comments left by users.
+
+### ___Dependencies___: 
+[AuthServiceImpl](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Controllers-and-services#commentserviceimpl)
+
+### ___Methods:___
+
+
+<details>
+<summary>findAllAdComments</summary>
+
+___View___: `findAllAdComments(Integer id)`
+
+___Description___: Returns all comments of the ad specified by ID.
+
+___Returned statuses and Json objects___: 
+* 200 - OK. Json:
+``` Json
+{
+  "count": 0,
+  "results": [
+    {
+      "author": 0,
+      "authorImage": "string",
+      "authorFirstName": "string",
+      "createdAt": 0,
+      "pk": 0,
+      "text": "string"
+    }
+  ]
+}
+```
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
+
+* 404 - [NotFoundCommentException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundcommentexception) command not found or not exist.
 
 
 
