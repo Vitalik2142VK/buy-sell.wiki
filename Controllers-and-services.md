@@ -202,10 +202,12 @@ ___Returned statuses and Json objects___:
 </details>
 
 
+
+
 ## `AuthController`
 
 ### ___Description___: 
-Designed to work with authorization and authentication.
+Designed to work with authorization, authentication and registration of new users.
 
 ### ___Dependencies___: 
 [AuthServiceImpl](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Controllers-and-services#authserviceimpl)
@@ -213,13 +215,39 @@ Designed to work with authorization and authentication.
 ### ___Methods:___
 
 
+<details>
+<summary>login</summary>
+
+___View___: `login(@RequestBody Login login)`
+
+___Description___: User authentication.
+
+___Returned statuses and Json objects___: 
+* 201 - OK.
+
+* 401 - Unauthorized.
+</details>
+
+
+<details>
+<summary>register</summary>
+
+___View___: `register(@RequestBody Register register)`
+
+___Description___: Registering a new user.
+
+___Returned statuses and Json objects___: 
+* 201 - Created.
+
+* 400 - Bad Request.
+</details>
 
 
 
-
-***
-
-
+<br>
+<hr>
+<hr>
+<br>
 
 
 
@@ -242,6 +270,8 @@ void| delete(Integer announceId)|the method delete announce
 AnnounceDtoOut| updateInfo(Integer announceId, CreateOrUpdateAd property)|the method update announce info
 String| updateImage(Integer announceId, MultipartFile image)|the method update announce image
 boolean| checkAuthor(Principal principal, int announceId) |the method checks the user
+<br>
+<hr>
 
 
 
@@ -256,6 +286,8 @@ Type of return value | Name and accepted arguments | Short description
 -- | -- | --
 boolean| login(String userName, String password)|
 boolean| register(Register register)|
+<br>
+<hr>
 
 
 
@@ -274,6 +306,8 @@ void| deleteAdComment(Integer adId, Integer commentId)| deletes the comment to t
 CommentDto| updateComment(Integer adId, Integer commentId, CreateOrUpdateCommentDto createOrUpdateCommentDto)|update the comment to the ad by the ad id and comment id
 boolean| checkAuthor(Principal principal, int commentId, int adId)|checks the author of the ad
 boolean| checkUserAuthorization(Principal principal)|checking user authorization
+<br>
+<hr>
 
 
 
