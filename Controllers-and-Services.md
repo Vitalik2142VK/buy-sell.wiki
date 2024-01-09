@@ -6,7 +6,7 @@
 Designed to work with ads.
 
 ### ___Dependencies___: 
-[AnnounceService](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Documentation#announceserviceimpl)
+[AnnounceService](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Controllers-and-services#announceserviceimpl)
 
 ### ___Methods:___
 
