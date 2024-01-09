@@ -19,7 +19,7 @@ ___View___: `getAll()`
 ___Description___: Returns all existing ads.
 
 ___Returned statuses and Json objects___: 
-* 200 - is OK. Json:
+* 200 - OK. Json:
 ``` Json
 {
   "count": 0,
@@ -45,7 +45,7 @@ ___View___: `getAllOfUser(@AuthenticationPrincipal UserAuth userDetails)`
 ___Description___: Returns all existing ads of the authorized user.
 
 ___Returned statuses and Json objects___: 
-* 200 - is OK. Json:
+* 200 - OK. Json:
 ``` Json
 {
   "count": 0,
@@ -89,6 +89,34 @@ ___Returned statuses and Json objects___:
 * 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) if the user is not logged in.
 </details>
 
+
+<details>
+<summary>get</summary>
+
+___View___: `get(@PathVariable Integer id)`
+
+___Description___: Provides information about the ad by the specified ID.
+
+___Returned statuses and Json objects___: 
+* 200 - OK. Json:
+``` Json
+{
+  "pk": 0,
+  "authorFirstName": "string",
+  "authorLastName": "string",
+  "description": "string",
+  "email": "string",
+  "image": "string",
+  "phone": "string",
+  "price": 0,
+  "title": "string"
+}
+```
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) if the user is not logged in.
+
+* 404 - [NotFoundAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundannounceexception) ad not found or not exist.
+</details>
 
 
 
