@@ -1,7 +1,4 @@
 # Controllers
-<details>
-
-<summary>AnnounceController</summary>
 
 ## `AnnounceController`
 
@@ -65,10 +62,6 @@ ___Returned statuses and Json objects___:
 ```
 
 * 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) if the user is not logged in.
-</details>
-
-
-
 </details>
 
 
