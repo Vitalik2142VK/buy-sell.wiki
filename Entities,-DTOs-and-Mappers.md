@@ -80,6 +80,35 @@ Stores data about user comments of ad received from the database.
 
 
 # DTO
+## User
+
+### NewPasswordUser
+___Description:___
+Stores user data received from the database.
+
+### Fields
+<details>
+<summary>fields</summary>
+
+`Integer id` - unique ID user
+
+`String email` - unique email user
+
+`String password` - hashed password
+
+`String firstName`
+
+`String lastName`
+
+`String phone`
+
+`Role role` - roles: ADMIN, USER
+
+`String image` - the name of the user's image file
+
+</details>
+
+
 
 
 
