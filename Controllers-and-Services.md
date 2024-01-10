@@ -239,7 +239,7 @@ ___Description___: Registering a new user.
 ___Returned statuses and Json objects___: 
 * 201 - Created.
 
-* 400 - Bad Request.
+* 400 - [UserExistException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#userexistexception) - the user with the specified email already exists
 </details>
 
 
