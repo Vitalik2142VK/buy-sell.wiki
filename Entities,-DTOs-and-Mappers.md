@@ -100,9 +100,11 @@ Accepts data from JSON to change the user's password
 <details>
 <summary>Json</summary>
 
-```
-"currentPassword": "stringst",
-"newPassword": "stringst"
+```json
+{
+  "currentPassword": "stringst",
+  "newPassword": "stringst"
+}
 ```
 
 </details>
@@ -128,10 +130,55 @@ Accepts data from JSON to update user data
 <details>
 <summary>Json</summary>
 
+```json
+{
+  "firstName": "string",
+  "lastName": "string",
+  "phone": "+7(999)999-00-00"
+}
 ```
-"firstName": "string",
-"lastName": "string",
-"phone": "+7(999)999-00-00"
+
+</details>
+
+
+### UserDto
+___Description:___
+The received data is transmitted to JSON for user data output
+
+### Information
+<details>
+<summary>fields</summary>
+
+`int id`
+
+`String email`
+
+`String firstName`
+
+`String lastName`
+
+`String phone`
+
+`Role role`
+
+`String image`
+
+</details>
+
+
+<details>
+<summary>Json</summary>
+
+```json
+{
+  "id": 0,
+  "email": "string",
+  "firstName": "string",
+  "lastName": "string",
+  "phone": "string",
+  "role": "USER",
+  "image": "string"
+}
 ```
 
 </details>
