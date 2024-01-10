@@ -237,7 +237,7 @@ ___Information:___
 
 ### AnnounceDtoOut
 ___Description:___
-The received data is transferred to the JSON format to display some of the ad data and is used by the (object) to display information from several ads.
+The received data is transferred to the JSON format to display some of the ad data and is used by the [AnnouncesDtoOut](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announcesdtoout) to display information from several ads.
 
 ___Information:___
 <details>
