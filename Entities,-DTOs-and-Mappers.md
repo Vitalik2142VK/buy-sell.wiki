@@ -86,7 +86,7 @@ Stores data about user comments of ad received from the database.
 ___Description:___
 Accepts data from JSON to change the user's password
 
-### Information
+___Information:___
 <details>
 <summary>fields</summary>
 
@@ -114,7 +114,7 @@ Accepts data from JSON to change the user's password
 ___Description:___
 Accepts data from JSON to update user data
 
-### Information
+___Information:___
 <details>
 <summary>fields</summary>
 
@@ -145,7 +145,7 @@ Accepts data from JSON to update user data
 ___Description:___
 The received data is transmitted to JSON for user data output
 
-### Information
+___Information:___
 <details>
 <summary>fields</summary>
 
