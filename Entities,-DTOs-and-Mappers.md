@@ -1,5 +1,90 @@
-# Mapper
+# Entity
+## User
+
+### Description
+Stores user data received from the database.
+
+### Fields
+<details>
+<summary>fields</summary>
+
+`Integer id` - unique ID user
+
+`String email` - unique email user
+
+`String password` - hashed password
+
+`String firstName`
+
+`String lastName`
+
+`String phone`
+
+`Role role` - roles: ADMIN, USER
+
+`String image` - the name of the user's image file
+
+</details>
+
+
+## Announce
+
+### Description
+Stores ad data obtained from the database.
+
+### Fields
+<details>
+<summary>fields</summary>
+
+`Integer id` - unique ID ad
+
+`User author` - the author of the current ad
+
+`String description` - product description in the ad
+
+`String image` - the name of the announces image file
+
+`int price` - product price in the ad
+
+`String title` - product name in the ad
+
+</details>
+
+
+## Comment
+
+### Description
+Stores data about user comments of ad received from the database.
+
+### Fields
+<details>
+<summary>fields</summary>
+
+`Integer id` - unique ID comment
+
+`User author` - the author of the current comment
+
+`Announce ad` - the announcement to which this comment was made
+
+`long createdAt` - time to create a comment in milliseconds
+
+`String text` - the text of the comment
+
+</details>
+
+
+
+
+<br>
+
+
 
 # DTO
 
-# Entity
+
+
+<br>
+
+
+
+# Mapper
