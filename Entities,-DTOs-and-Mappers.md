@@ -188,7 +188,7 @@ ___Information:___
 
 ### AnnounceDtoIn
 ___Description:___
-The received data is transferred to the JSON format for displaying data about the ad.
+The received data is transferred to JSON format to display data about the ad when it is opened.
 
 ___Information:___
 <details>
