@@ -235,6 +235,47 @@ ___Information:___
 </details>
 
 
+### AnnounceDtoOut
+___Description:___
+The received data is transferred to the JSON format to display some of the ad data and is used by the (object) to display information from several ads.
+
+___Information:___
+<details>
+<summary>fields</summary>
+
+`int author` - ID user author ad
+
+`String image`
+
+`int pk` - ID ad
+
+`int price`
+
+`String title`
+
+</details>
+
+
+<details>
+<summary>Json</summary>
+
+```json
+{
+  "pk": 0,
+  "authorFirstName": "string",
+  "authorLastName": "string",
+  "description": "string",
+  "email": "string",
+  "image": "string",
+  "phone": "string",
+  "price": 0,
+  "title": "string"
+}
+```
+
+</details>
+
+
 
 
 
