@@ -261,13 +261,9 @@ ___Information:___
 
 ```json
 {
-  "pk": 0,
-  "authorFirstName": "string",
-  "authorLastName": "string",
-  "description": "string",
-  "email": "string",
+  "author": 0,
   "image": "string",
-  "phone": "string",
+  "pk": 0,
   "price": 0,
   "title": "string"
 }
@@ -275,6 +271,41 @@ ___Information:___
 
 </details>
 
+
+### AnnouncesDtoOut
+___Description:___
+The received data is transmitted in JSON format to display the list of ads.
+
+___Information:___
+<details>
+<summary>fields</summary>
+
+`int count` - the number of ads in the list
+
+`List<AnnounceDtoOut> results` - list of ads
+
+</details>
+
+
+<details>
+<summary>Json</summary>
+
+```json
+{
+  "count": 0,
+  "results": [
+    {
+      "author": 0,
+      "image": "string",
+      "pk": 0,
+      "price": 0,
+      "title": "string"
+    }
+  ]
+}
+```
+
+</details>
 
 
 
