@@ -426,7 +426,7 @@ ___Returned statuses and Json objects___:
 {
   "firstName": "string",
   "lastName": "string",
-  "phone": "+7 (999)999-9999"
+  "phone": "+7(999)999-99-99"
 }
 ```
 
