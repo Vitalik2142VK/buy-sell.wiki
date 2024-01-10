@@ -84,7 +84,7 @@ Stores data about user comments of ad received from the database.
 
 ### NewPasswordUser
 ___Description:___
-Accepts data from JSON to change the user's password
+Accepts data from JSON to change the user's password.
 
 ___Information:___
 <details>
@@ -112,7 +112,7 @@ ___Information:___
 
 ### UserChangeDto
 ___Description:___
-Accepts data from JSON to update user data
+Accepts data from JSON to update user data.
 
 ___Information:___
 <details>
@@ -143,7 +143,7 @@ ___Information:___
 
 ### UserDto
 ___Description:___
-The received data is transmitted to JSON for user data output
+The received data is transmitted to JSON for user data output.
 
 ___Information:___
 <details>
@@ -178,6 +178,57 @@ ___Information:___
   "phone": "string",
   "role": "USER",
   "image": "string"
+}
+```
+
+</details>
+
+
+## Announce
+
+### AnnounceDtoIn
+___Description:___
+The received data is transferred to the JSON format for displaying data about the ad.
+
+___Information:___
+<details>
+<summary>fields</summary>
+
+`int pk` - ad ID
+
+`String authorFirstName`
+
+`String authorLastName`
+
+`String description`
+
+`String email`
+
+`String image`
+
+`String phone`
+
+`int price`
+
+`String title`
+
+</details>
+
+
+<details>
+<summary>Json</summary>
+
+```json
+{
+  "pk": 0,
+  "authorFirstName": "string",
+  "authorLastName": "string",
+  "description": "string",
+  "email": "string",
+  "image": "string",
+  "phone": "string",
+  "price": 0,
+  "title": "string"
 }
 ```
 
