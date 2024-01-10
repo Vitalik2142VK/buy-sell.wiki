@@ -251,7 +251,7 @@ ___Returned statuses and Json objects___:
 Designed to work with comments left by users.
 
 ### ___Dependencies___: 
-[AuthServiceImpl](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Controllers-and-services#commentserviceimpl)
+[CommentService](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Controllers-and-Services#commentserviceimpl)
 
 ### ___Methods:___
 
@@ -356,6 +356,107 @@ ___Returned statuses and Json objects___:
 * 403 - [UserNotAuthorCommentException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#usernotauthorcommentexception) the user is not logged in.
 
 * 404 - [NotFoundAnnounceException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundannounceexception) ad not found or not exist. [NotFoundCommentException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfoundcommentexception) comment not found or not exist.
+</details>
+
+
+
+
+## `UserController`
+
+### ___Description___: 
+Designed to work with user data.
+
+### ___Dependencies___: 
+[UserService](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Controllers-and-Services#userserviceimpl)
+
+### ___Methods:___
+
+
+<details>
+<summary>setPassword</summary>
+
+___View___: `setPassword(NewPasswordUser newPassword, UserAuth userDetails)`
+
+___Description___: Updates password user.
+
+___Returned statuses and Json objects___: 
+* 200 - OK. 
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
+
+* 403 - old password is incorrect.
+</details>
+
+
+<details>
+<summary>getUser</summary>
+
+___View___: `getUser(UserAuth userDetails)`
+
+___Description___: Gets information about the current user.
+
+___Returned statuses and Json objects___: 
+* 200 - OK. Json:
+``` Json
+{
+  "id": 0,
+  "email": "string",
+  "firstName": "string",
+  "lastName": "string",
+  "phone": "string",
+  "role": "USER",
+  "image": "string"
+}
+```
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
+</details>
+
+
+<details>
+<summary>putUser</summary>
+
+___View___: `putUser(UserChangeDto userChange, UserAuth userDetails)`
+
+___Description___: Updates information about the current user.
+
+___Returned statuses and Json objects___: 
+* 200 - OK. Json:
+``` Json
+{
+  "firstName": "string",
+  "lastName": "string",
+  "phone": "+7 (999)999-9999"
+}
+```
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
+</details>
+
+
+<details>
+<summary>putUserImage</summary>
+
+___View___: `putUserImage(MultipartFile image, UserAuth userDetails)`
+
+___Description___: Updates image the current user.
+
+___Returned statuses and Json objects___: 
+* 200 - OK.
+
+* 401 - [NotFoundUserException](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Exceptions#notfounduserexception) the user is not logged in.
+</details>
+
+
+<details>
+<summary>getImage</summary>
+
+___View___: `getImage(String nameImage)`
+
+___Description___: Returns an array of bytes by the specified image name.
+
+___Returned statuses and Json objects___: 
+* 200 - OK.
 </details>
 
 
