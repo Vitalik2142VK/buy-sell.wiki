@@ -84,27 +84,55 @@ Stores data about user comments of ad received from the database.
 
 ### NewPasswordUser
 ___Description:___
-Stores user data received from the database.
+Accepts data from JSON to change the user's password
 
-### Fields
+### Information
 <details>
 <summary>fields</summary>
 
-`Integer id` - unique ID user
+`String currentPassword`
 
-`String email` - unique email user
+`String newPassword`
 
-`String password` - hashed password
+</details>
 
-`String firstName`
 
-`String lastName`
+<details>
+<summary>Json</summary>
+
+```
+"currentPassword": "stringst",
+"newPassword": "stringst"
+```
+
+</details>
+
+
+### UserChangeDto
+___Description:___
+Accepts data from JSON to update user data
+
+### Information
+<details>
+<summary>fields</summary>
+
+`String currentPassword`
+
+`String newPassword`
 
 `String phone`
 
-`Role role` - roles: ADMIN, USER
+</details>
 
-`String image` - the name of the user's image file
+
+<details>
+<summary>Json</summary>
+
+```
+"firstName": "string",
+"lastName": "string",
+"phone": "+7(999)999-00-00"
+```
 
 </details>
 
