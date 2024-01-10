@@ -308,6 +308,37 @@ ___Information:___
 </details>
 
 
+### CreateOrUpdateAd
+___Description:___
+Accepts data from JSON to update or create an ad
+
+___Information:___
+<details>
+<summary>fields</summary>
+
+`String title`
+
+`int price`
+
+`String description`
+
+</details>
+
+
+<details>
+<summary>Json</summary>
+
+```json
+{
+  "title": "string",
+  "price": 1000,
+  "description": "string"
+}
+```
+
+</details>
+
+
 
 
 <br>
