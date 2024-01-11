@@ -84,7 +84,7 @@ Stores data about user comments of ad received from the database.
 
 ### Login
 ___Description:___
-Accepts data from JSON for user authentication.
+For user authentication.
 
 ___Information:___
 <details>
