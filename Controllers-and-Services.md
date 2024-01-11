@@ -479,12 +479,12 @@ ___Dependencies___: `AnnounceRepository`, `UserRepository`. `CommentRepository`.
 ___Methods:___
 Type of return value | Name and accepted arguments | Short description
 -- | -- | --
-AnnouncesDtoOut |  getAll() | the method returns all announces
-AnnouncesDtoOut | getAllOfUser(UserAuth userDetails)|the method returns all user announces
-AnnounceDtoIn | get(Integer id)|the method returns announce by id
-AnnounceDtoOut| add(CreateOrUpdateAd properties, MultipartFile image, UserAuth userDetails)|the method add announce
+[AnnouncesDtoOut](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announcesdtoout) |  getAll() | the method returns all announces
+[AnnouncesDtoOut](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announcesdtoout) | getAllOfUser(UserAuth userDetails)|the method returns all user announces
+[AnnounceDtoIn](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announcedtoin) | get(Integer id)|the method returns announce by id
+[AnnounceDtoOut](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announcedtoout) | add([CreateOrUpdateAd](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#createorupdatead) properties, MultipartFile image, UserAuth userDetails)|the method add announce
 void| delete(Integer announceId)|the method delete announce
-AnnounceDtoOut| updateInfo(Integer announceId, CreateOrUpdateAd property)|the method update announce info
+[AnnounceDtoOut](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announcedtoout) | updateInfo(Integer announceId, [CreateOrUpdateAd](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#createorupdatead) property)|the method update announce info
 String| updateImage(Integer announceId, MultipartFile image)|the method update announce image
 boolean| checkAuthor(Principal principal, int announceId) |the method checks the user
 <br>
@@ -501,8 +501,8 @@ ___Dependencies___: `UserAuthDetailsService`, `PasswordEncoder`. `UserRepository
 ___Methods:___
 Type of return value | Name and accepted arguments | Short description
 -- | -- | --
-boolean| login(String userName, String password)|
-boolean| register(Register register)|
+boolean| login(String userName, String password)| user authentication
+boolean| register([Register](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#register) register)| registering a new user
 <br>
 <hr>
 
