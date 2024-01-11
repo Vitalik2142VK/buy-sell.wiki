@@ -517,10 +517,10 @@ ___Dependencies___: `CommentRepository`, `AnnounceRepository`. `UserRepository`.
 ___Methods:___
 Type of return value | Name and accepted arguments | Short description
 -- | -- | --
-CommentsDto| findAllAdComments(Integer adId)| searches for and returns a list of all comments to the ad by the ad id
-CommentDto| createComment(Integer id, CreateOrUpdateCommentDto createOrUpdateComment, UserAuth userDetails)|creates a comment to the ad by the ad id
+[CommentsDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#commentsdto) | findAllAdComments(Integer adId)| searches for and returns a list of all comments to the ad by the ad id
+[CommentDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#commentdto) | createComment(Integer id, [CreateOrUpdateCommentDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#createorupdatecommentdto) createOrUpdateComment, UserAuth userDetails)|creates a comment to the ad by the ad id
 void| deleteAdComment(Integer adId, Integer commentId)| deletes the comment to the ad by the ad id and comment id
-CommentDto| updateComment(Integer adId, Integer commentId, CreateOrUpdateCommentDto createOrUpdateCommentDto)|update the comment to the ad by the ad id and comment id
+[CommentDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#commentdto) | updateComment(Integer adId, Integer commentId, [CreateOrUpdateCommentDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#createorupdatecommentdto) createOrUpdateCommentDto)|update the comment to the ad by the ad id and comment id
 boolean| checkAuthor(Principal principal, int commentId, int adId)|checks the author of the ad
 boolean| checkUserAuthorization(Principal principal)|checking user authorization
 <br>
@@ -538,6 +538,6 @@ ___Methods:___
 Type of return value | Name and accepted arguments | Short description
 -- | -- | --
 boolean| changePassword(NewPasswordUser newPassword, UserAuth userDetails)|change the user's password
-UserDto| getUserDto(UserAuth userDetails)|provides data about the current user
-UserChangeDto| putUser(UserChangeDto userChange, UserAuth userDetails)|change data about the current user
+[UserDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#userdto) | getUserDto(UserAuth userDetails)|provides data about the current user
+[UserChangeDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#userchangedto) | putUser(UserChangeDto userChange, UserAuth userDetails)|change data about the current user
 void| putUserImage(MultipartFile image, UserAuth userDetails)|update the user's image
