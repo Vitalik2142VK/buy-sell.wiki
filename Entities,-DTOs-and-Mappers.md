@@ -310,7 +310,7 @@ ___Information:___
 
 ### CreateOrUpdateAd
 ___Description:___
-Accepts data from JSON to update or create an ad
+Accepts data from JSON to update or create an ad.
 
 ___Information:___
 <details>
@@ -339,6 +339,109 @@ ___Information:___
 </details>
 
 
+## Comment
+
+### CommentDto
+___Description:___
+The received data is transferred to JSON format to display data about the comment and is used by the [CommentsDto]() to display all comments of the ad.
+
+___Information:___
+<details>
+<summary>fields</summary>
+
+`int author` - user ID
+
+`String authorImage` - names of the user's image
+
+`String authorFirstName`
+
+`long createdAt`- date and time of comment creation in milliseconds
+
+`int pk` - comment ID
+
+`String text` - the text of the comment
+
+</details>
+
+
+<details>
+<summary>Json</summary>
+
+```json
+{
+  "author": 0,
+  "image": "string",
+  "createdAt": 10000",
+  "pk": 0,
+  "price": 0,
+  "title": "string"
+}
+```
+
+</details>
+
+
+### CommentsDto
+___Description:___
+The received data is transmitted in JSON format to display all the comments of the ad.
+
+___Information:___
+<details>
+<summary>fields</summary>
+
+`int count` - the number of comments on the ad
+
+`List<CommentDto> results` - list of comments
+
+</details>
+
+
+<details>
+<summary>Json</summary>
+
+```json
+{
+  "count": 0,
+  "results": [
+    {
+      "author": 0,
+      "image": "string",
+      "createdAt": 10000",
+      "pk": 0,
+      "price": 0,
+      "title": "string"
+    }
+  ]
+}
+```
+
+</details>
+
+
+### CreateOrUpdateCommentDto
+___Description:___
+Accepts data from JSON to update or create a comment.
+
+___Information:___
+<details>
+<summary>fields</summary>
+
+`String text` - the text of the comment
+
+</details>
+
+
+<details>
+<summary>Json</summary>
+
+```json
+{
+  "text": "stringst"
+}
+```
+
+</details>
+
 
 
 <br>
@@ -350,7 +453,7 @@ ___Information:___
 ## UserMapper
 
 ### Description
-Converts from entity [User](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#user) to [DTO](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#user-1) and back
+Converts from entity [User](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#user) to [DTO](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#user-1) and back.
 
 ### Methods
 Type of return value | Name and accepted arguments | Short description
@@ -360,10 +463,10 @@ Type of return value | Name and accepted arguments | Short description
 UserChangeDto
 
 
-## CommentMapper
+## AnnounceMapper
 
 ### Description
-Converts from entity [Announce](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce) to [DTO](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce-1) and back
+Converts from entity [Announce](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce) to [DTO](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce-1) and back.
 
 ### Methods
 Type of return value | Name and accepted arguments | Short description
