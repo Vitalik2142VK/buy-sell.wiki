@@ -346,3 +346,32 @@ ___Information:___
 
 
 # Mapper
+
+## UserMapper
+
+### Description
+Converts from entity [User](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#user) to [DTO](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#user-1) and back
+
+### Methods
+Type of return value | Name and accepted arguments | Short description
+-- | -- | --
+[UserDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#userdto) | mapToUserDto([User](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#user) user) | Converts User unto UserDto
+[User](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#user) | mapToUserForUserChangeDto([UserChangeDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#userchangedto) dto, User user) | Updates User from
+UserChangeDto
+
+
+## CommentMapper
+
+### Description
+Converts from entity [Announce](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce) to [DTO](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce-1) and back
+
+### Methods
+Type of return value | Name and accepted arguments | Short description
+-- | -- | --
+[AnnounceDtoOut](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announcedtoout) | toDTO([Announce](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce) announce) | Converts Announce into AnnounceDtoOut
+[AnnounceDtoIn](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announcedtoin) | toDtoIn([Announce](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce) announce, [User](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#user) user) | Converts Announce into AnnounceDtoIn
+[Announce](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce) | toAnnounce([CreateOrUpdateAd](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#createorupdatead) properties, [Announce](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce) announce) | Update Announce from CreateOrUpdateAd
+[Announce](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce) | toAnnounce([CreateOrUpdateAd](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#createorupdatead) properties, [User](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#user) user, String work) | Creates Announce from CreateOrUpdateAd. String work - it's name of the image
+[AnnouncesDtoOut](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announcesdtoout) | announceListToAnnounceDtoOutList(List<[Announce](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce)> announces) | Converts List<Announce> into AnnouncesDtoOut
+
+
