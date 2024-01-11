@@ -343,7 +343,7 @@ ___Information:___
 
 ### CommentDto
 ___Description:___
-The received data is transferred to JSON format to display data about the comment and is used by the [CommentsDto]() to display all comments of the ad.
+The received data is transferred to JSON format to display data about the comment and is used by the [CommentsDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#commentsdto) to display all comments of the ad.
 
 ___Information:___
 <details>
@@ -478,3 +478,14 @@ Type of return value | Name and accepted arguments | Short description
 [AnnouncesDtoOut](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announcesdtoout) | announceListToAnnounceDtoOutList(List<[Announce](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#announce)> announces) | Converts List<Announce> into AnnouncesDtoOut
 
 
+## CommentMapper
+
+### Description
+Converts from entity [Comment](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#comment) to [DTO](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#comment-1) and back.
+
+### Methods
+Type of return value | Name and accepted arguments | Short description
+-- | -- | --
+[CommentDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#commentdto) | mapToCommentDto([Comment](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#comment) comment) | Converts Comment into CommentDto
+[Comment](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#comment) | mapToNewComment([CreateOrUpdateCommentDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#createorupdatecommentdto) commentDto) | Creates Comment from CreateOrUpdateCommentDto
+[CommentsDto](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#commentsdto) | commentListToCommentDtoList(List<[Comment](https://github.com/Vitalik2142VK/example-for-graduate-work/wiki/Entities,-DTOs-and-Mappers#comment)> comments) | Converts List<Comment> into CommentsDto
