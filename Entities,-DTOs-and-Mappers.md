@@ -80,6 +80,78 @@ Stores data about user comments of ad received from the database.
 
 
 # DTO
+## Auth
+
+### Login
+___Description:___
+Accepts data from JSON for user authentication.
+
+___Information:___
+<details>
+<summary>fields</summary>
+
+`String username`
+
+`String password`
+
+</details>
+
+
+<details>
+<summary>Json</summary>
+
+```json
+{
+  "password": "string",
+  "username": "string"
+}
+```
+
+</details>
+
+
+### Register
+___Description:___
+Accepts data from JSON to register a new user.
+
+___Information:___
+<details>
+<summary>fields</summary>
+
+`String username`
+
+`String password`
+
+`String firstName`
+
+`String lastName`
+
+`String phone`
+
+`Role role`
+
+</details>
+
+
+<details>
+<summary>Json</summary>
+
+```json
+{
+  "username": "string",
+  "password": "string",
+  "firstName": "string",
+  "lastName": "string",
+  "phone": "+7(999)999-00-00",
+  "role": "USER"
+}
+```
+
+</details>
+
+
+
+
 ## User
 
 ### NewPasswordUser
@@ -102,8 +174,8 @@ ___Information:___
 
 ```json
 {
-  "currentPassword": "stringst",
-  "newPassword": "stringst"
+  "currentPassword": "string",
+  "newPassword": "string"
 }
 ```
 
@@ -436,7 +508,7 @@ ___Information:___
 
 ```json
 {
-  "text": "stringst"
+  "text": "string"
 }
 ```
 
